@@ -1,0 +1,5 @@
+invoice_id,branch,invoice_date,customer,amount,quantity,notes
+N-1001,north,2026-11-02,Acme Traders,"1,250.00",5,
+N-1002,north,2026-11-03,Blue Fern Cafe,320.50,2,repeat order
+N-1003,north,2026-11-05,Kite Logistics,-40.00,1,refund keyed as sale
+N-1004,north,2026-11-31,Acme Traders,99.99,1,

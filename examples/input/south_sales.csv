@@ -1,0 +1,5 @@
+Invoice ID,Branch,Invoice Date,Customer,Amount,Quantity,Notes
+S-2001,south,2026-11-01,Lotus Pharmacy,780.00,3,
+S-2002,south,2026-11-02,,150.00,1,missing customer
+S-2002,south,2026-11-02,River Books,60.00,2.5,
+S-2003,south,2026-11-04,Orchid Salon,410.00,4,
