@@ -1,0 +1,14 @@
+{
+  "key": ["invoice_id"],
+  "group_column": "branch",
+  "amount_column": "amount",
+  "columns": [
+    {"name": "invoice_id", "type": "string"},
+    {"name": "branch", "type": "string", "allowed": ["north", "south", "east"]},
+    {"name": "invoice_date", "type": "date"},
+    {"name": "customer", "type": "string"},
+    {"name": "amount", "type": "decimal", "min": 0},
+    {"name": "quantity", "type": "integer", "min": 1},
+    {"name": "notes", "type": "string", "required": false}
+  ]
+}

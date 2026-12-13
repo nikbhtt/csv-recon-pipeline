@@ -1,0 +1,4 @@
+branch,expected_rows,expected_amount
+north,4,1630.49
+south,4,1400.00
+east,2,500.00
